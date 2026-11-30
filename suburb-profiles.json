@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "last_updated": "2026-11-15T15:19:40.744Z",
+    "last_updated": "2026-11-29T15:19:34.695Z",
     "sources": [
       "Census ACS 2023",
       "WalkScore (2026-06-21)",
-      "NTREIS (2026-11-15)",
+      "NTREIS (2026-11-29)",
       "Niche ISD (2026-11-08)",
       "Google Places (2026-05-19)",
       "Niche City (2026-11-08)",
@@ -190,7 +190,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -233,7 +233,7 @@
         "sfr_pct_of_original_price": 96.6,
         "sfr_days_on_market": 32.7,
         "sfr_months_supply": 3,
-        "sfr_inventory": 255.4,
+        "sfr_inventory": 255.7,
         "sfr_closed_sales_12mo": 994,
         "market_condition": "balanced",
         "condo_median_price": 380898.3,
@@ -359,7 +359,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -402,7 +402,7 @@
         "sfr_pct_of_original_price": 91.7,
         "sfr_days_on_market": 56.8,
         "sfr_months_supply": 6.1,
-        "sfr_inventory": 419.6,
+        "sfr_inventory": 420,
         "sfr_closed_sales_12mo": 824,
         "market_condition": "buyer",
         "condo_median_price": null,
@@ -519,7 +519,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -562,7 +562,7 @@
         "sfr_pct_of_original_price": 95,
         "sfr_days_on_market": 57.5,
         "sfr_months_supply": 5.2,
-        "sfr_inventory": 191.2,
+        "sfr_inventory": 191.6,
         "sfr_closed_sales_12mo": 426,
         "market_condition": "balanced",
         "condo_median_price": 288991,
@@ -700,7 +700,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "estimate"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -737,19 +737,19 @@
         "ws_link": "https://www.walkscore.com/score/Arlington-TX/lat=32.7357/lng=-97.1081/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 334234.8,
-        "sfr_avg_price": 368467,
+        "sfr_median_price": 334151.5,
+        "sfr_avg_price": 368296.4,
         "sfr_median_price_per_sqft": 177.8,
         "sfr_pct_of_original_price": 97.1,
-        "sfr_days_on_market": 31.1,
+        "sfr_days_on_market": 30.9,
         "sfr_months_supply": 3.1,
-        "sfr_inventory": 733.5,
-        "sfr_closed_sales_12mo": 2713,
+        "sfr_inventory": 734.1,
+        "sfr_closed_sales_12mo": 2714,
         "market_condition": "balanced",
         "condo_median_price": 139850,
         "condo_closed_sales_12mo": 107,
         "condo_days_on_market": 66.7,
-        "condo_months_supply": 8.9,
+        "condo_months_supply": 8.8,
         "tiers": {
           "starter": {
             "label": "Starter",
@@ -758,16 +758,16 @@
             "median_sale_price": 302779,
             "price_per_sqft": 176.2,
             "sqft": 1718,
-            "closed_sales": 1933
+            "closed_sales": 1935
           },
           "typical": {
             "label": "Typical",
             "min": 400000,
             "max": 699999,
-            "median_sale_price": 468621,
-            "price_per_sqft": 180.3,
-            "sqft": 2599,
-            "closed_sales": 697
+            "median_sale_price": 468205,
+            "price_per_sqft": 180,
+            "sqft": 2601,
+            "closed_sales": 696
           },
           "moveup": {
             "label": "Move-up",
@@ -801,7 +801,7 @@
         "split_isd": false
       },
       "quiz": {
-        "sfr_median_price": 334234.8,
+        "sfr_median_price": 334151.5,
         "overall_isd_grade": 9,
         "academics_isd_grade": 8,
         "pct_households_with_children": 34.6,
@@ -869,7 +869,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -912,7 +912,7 @@
         "sfr_pct_of_original_price": 95.1,
         "sfr_days_on_market": 44.7,
         "sfr_months_supply": 5.5,
-        "sfr_inventory": 456.3,
+        "sfr_inventory": 457.1,
         "sfr_closed_sales_12mo": 1086,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -1029,7 +1029,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -1072,7 +1072,7 @@
         "sfr_pct_of_original_price": 97,
         "sfr_days_on_market": 50.1,
         "sfr_months_supply": 4.4,
-        "sfr_inventory": 209.1,
+        "sfr_inventory": 209.3,
         "sfr_closed_sales_12mo": 542,
         "market_condition": "balanced",
         "condo_median_price": 300500,
@@ -1198,7 +1198,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -1235,14 +1235,14 @@
         "ws_link": "https://www.walkscore.com/score/Bedford-TX/lat=32.844/lng=-97.1431/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 395043.6,
-        "sfr_avg_price": 413722.5,
-        "sfr_median_price_per_sqft": 207,
+        "sfr_median_price": 394626.9,
+        "sfr_avg_price": 412926.1,
+        "sfr_median_price_per_sqft": 206.9,
         "sfr_pct_of_original_price": 98.1,
-        "sfr_days_on_market": 21.6,
-        "sfr_months_supply": 2.3,
-        "sfr_inventory": 87.3,
-        "sfr_closed_sales_12mo": 443,
+        "sfr_days_on_market": 21.4,
+        "sfr_months_supply": 2.4,
+        "sfr_inventory": 87.8,
+        "sfr_closed_sales_12mo": 444,
         "market_condition": "seller",
         "condo_median_price": 241035.8,
         "condo_closed_sales_12mo": 12,
@@ -1253,10 +1253,10 @@
             "label": "Starter",
             "min": 0,
             "max": 399999,
-            "median_sale_price": 340917,
-            "price_per_sqft": 206.7,
-            "sqft": 1649,
-            "closed_sales": 228
+            "median_sale_price": 340083,
+            "price_per_sqft": 206.5,
+            "sqft": 1647,
+            "closed_sales": 229
           },
           "typical": {
             "label": "Typical",
@@ -1291,7 +1291,7 @@
         "split_isd": false
       },
       "quiz": {
-        "sfr_median_price": 395043.6,
+        "sfr_median_price": 394626.9,
         "overall_isd_grade": 13,
         "academics_isd_grade": 12,
         "pct_households_with_children": 26.7,
@@ -1335,14 +1335,14 @@
         "osm_fetch_date": "2026-05-19"
       },
       "scores": {
-        "family_score": 75,
+        "family_score": 76,
         "value_score": 87,
         "sub_scores": {
           "education": 88,
           "safety": 77,
           "family_community": 77,
           "commute": 54,
-          "market_stability": 95
+          "market_stability": 98
         },
         "amenity_ranks": {
           "parks_count": 292,
@@ -1359,7 +1359,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -1396,14 +1396,14 @@
         "ws_link": "https://www.walkscore.com/score/Burleson-TX/lat=32.5421/lng=-97.3208/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 350187.9,
-        "sfr_avg_price": 394535.6,
-        "sfr_median_price_per_sqft": 174.2,
+        "sfr_median_price": 349658.8,
+        "sfr_avg_price": 394349.3,
+        "sfr_median_price_per_sqft": 174,
         "sfr_pct_of_original_price": 96.2,
-        "sfr_days_on_market": 39.3,
+        "sfr_days_on_market": 39.2,
         "sfr_months_supply": 3.6,
-        "sfr_inventory": 279,
-        "sfr_closed_sales_12mo": 952,
+        "sfr_inventory": 279.3,
+        "sfr_closed_sales_12mo": 953,
         "market_condition": "balanced",
         "condo_median_price": null,
         "condo_closed_sales_12mo": 0,
@@ -1414,10 +1414,10 @@
             "label": "Starter",
             "min": 0,
             "max": 399999,
-            "median_sale_price": 298500,
-            "price_per_sqft": 170.5,
+            "median_sale_price": 298292,
+            "price_per_sqft": 170.4,
             "sqft": 1751,
-            "closed_sales": 611
+            "closed_sales": 612
           },
           "typical": {
             "label": "Typical",
@@ -1460,7 +1460,7 @@
         "split_isd": false
       },
       "quiz": {
-        "sfr_median_price": 350187.9,
+        "sfr_median_price": 349658.8,
         "overall_isd_grade": 11,
         "academics_isd_grade": 10,
         "pct_households_with_children": 42.6,
@@ -1528,7 +1528,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -1565,14 +1565,14 @@
         "ws_link": "https://www.walkscore.com/score/Carrollton-TX/lat=32.9537/lng=-96.8903/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 418568.8,
-        "sfr_avg_price": 465435.8,
-        "sfr_median_price_per_sqft": 215.2,
+        "sfr_median_price": 418562.5,
+        "sfr_avg_price": 465257.1,
+        "sfr_median_price_per_sqft": 215.3,
         "sfr_pct_of_original_price": 97,
         "sfr_days_on_market": 24.9,
         "sfr_months_supply": 2.8,
-        "sfr_inventory": 245.8,
-        "sfr_closed_sales_12mo": 1046,
+        "sfr_inventory": 246,
+        "sfr_closed_sales_12mo": 1047,
         "market_condition": "seller",
         "condo_median_price": 216354.2,
         "condo_closed_sales_12mo": 32,
@@ -1583,10 +1583,10 @@
             "label": "Starter",
             "min": 0,
             "max": 399999,
-            "median_sale_price": 346298,
-            "price_per_sqft": 213.2,
-            "sqft": 1624,
-            "closed_sales": 450
+            "median_sale_price": 346090,
+            "price_per_sqft": 213.3,
+            "sqft": 1623,
+            "closed_sales": 451
           },
           "typical": {
             "label": "Typical",
@@ -1646,7 +1646,7 @@
         ]
       },
       "quiz": {
-        "sfr_median_price": 418568.8,
+        "sfr_median_price": 418562.5,
         "overall_isd_grade": 10,
         "academics_isd_grade": 10,
         "pct_households_with_children": 30.2,
@@ -1714,7 +1714,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -1756,8 +1756,8 @@
         "sfr_median_price_per_sqft": 163.6,
         "sfr_pct_of_original_price": 97.1,
         "sfr_days_on_market": 28.8,
-        "sfr_months_supply": 3.8,
-        "sfr_inventory": 153.3,
+        "sfr_months_supply": 3.9,
+        "sfr_inventory": 153.7,
         "sfr_closed_sales_12mo": 482,
         "market_condition": "balanced",
         "condo_median_price": 134562.5,
@@ -1884,7 +1884,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -1922,13 +1922,13 @@
       },
       "market": {
         "sfr_median_price": 511353.6,
-        "sfr_avg_price": 579022.8,
+        "sfr_avg_price": 578933.5,
         "sfr_median_price_per_sqft": 185.3,
         "sfr_pct_of_original_price": 90.6,
-        "sfr_days_on_market": 68.3,
+        "sfr_days_on_market": 68.6,
         "sfr_months_supply": 6.6,
-        "sfr_inventory": 928.8,
-        "sfr_closed_sales_12mo": 1720,
+        "sfr_inventory": 929.8,
+        "sfr_closed_sales_12mo": 1723,
         "market_condition": "buyer",
         "condo_median_price": null,
         "condo_closed_sales_12mo": 0,
@@ -1948,10 +1948,10 @@
             "label": "Typical",
             "min": 400000,
             "max": 699999,
-            "median_sale_price": 526209,
-            "price_per_sqft": 179.8,
-            "sqft": 2927,
-            "closed_sales": 997
+            "median_sale_price": 526091,
+            "price_per_sqft": 179.9,
+            "sqft": 2924,
+            "closed_sales": 1000
           },
           "moveup": {
             "label": "Move-up",
@@ -2065,7 +2065,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -2107,8 +2107,8 @@
         "sfr_median_price_per_sqft": 160.2,
         "sfr_pct_of_original_price": 96.1,
         "sfr_days_on_market": 59.8,
-        "sfr_months_supply": 4.5,
-        "sfr_inventory": 306.3,
+        "sfr_months_supply": 4.6,
+        "sfr_inventory": 306.7,
         "sfr_closed_sales_12mo": 820,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -2208,7 +2208,7 @@
           "safety": 77,
           "family_community": 61,
           "commute": 56,
-          "market_stability": 100
+          "market_stability": 99
         },
         "amenity_ranks": {
           "parks_count": 24,
@@ -2225,7 +2225,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -2268,7 +2268,7 @@
         "sfr_pct_of_original_price": 97.1,
         "sfr_days_on_market": 20.3,
         "sfr_months_supply": 2.4,
-        "sfr_inventory": 66.9,
+        "sfr_inventory": 66.8,
         "sfr_closed_sales_12mo": 311,
         "market_condition": "seller",
         "condo_median_price": 467795.8,
@@ -2412,7 +2412,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -2598,7 +2598,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -2785,7 +2785,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -2827,8 +2827,8 @@
         "sfr_median_price_per_sqft": 146.3,
         "sfr_pct_of_original_price": 95.6,
         "sfr_days_on_market": 34.3,
-        "sfr_months_supply": 3.3,
-        "sfr_inventory": 228.4,
+        "sfr_months_supply": 3.4,
+        "sfr_inventory": 229.4,
         "sfr_closed_sales_12mo": 794,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -2936,7 +2936,7 @@
           "shopping_total_suburbs": 65,
           "population_source": null
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -2974,16 +2974,16 @@
       },
       "market": {
         "sfr_median_price": 504860.1,
-        "sfr_avg_price": 757563.8,
-        "sfr_median_price_per_sqft": 246.6,
+        "sfr_avg_price": 757605.7,
+        "sfr_median_price_per_sqft": 246.5,
         "sfr_pct_of_original_price": 96,
         "sfr_days_on_market": 29.3,
         "sfr_months_supply": 4.4,
-        "sfr_inventory": 2820.8,
-        "sfr_closed_sales_12mo": 7451,
+        "sfr_inventory": 2824.2,
+        "sfr_closed_sales_12mo": 7453,
         "market_condition": "balanced",
-        "condo_median_price": 275350.3,
-        "condo_closed_sales_12mo": 1465,
+        "condo_median_price": 275350.2,
+        "condo_closed_sales_12mo": 1466,
         "condo_days_on_market": 52.8,
         "condo_months_supply": 8.9,
         "tiers": {
@@ -2994,7 +2994,7 @@
             "median_sale_price": 262721,
             "price_per_sqft": 173.8,
             "sqft": 1512,
-            "closed_sales": 3010
+            "closed_sales": 3011
           },
           "typical": {
             "label": "Typical",
@@ -3018,10 +3018,10 @@
             "label": "Luxury",
             "min": 1000000,
             "max": null,
-            "median_sale_price": 1568000,
-            "price_per_sqft": 423,
-            "sqft": 3707,
-            "closed_sales": 1581
+            "median_sale_price": 1567958,
+            "price_per_sqft": 423.1,
+            "sqft": 3706,
+            "closed_sales": 1582
           }
         }
       },
@@ -3105,7 +3105,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -3143,13 +3143,13 @@
       },
       "market": {
         "sfr_median_price": 362442,
-        "sfr_avg_price": 403724.8,
+        "sfr_avg_price": 403919.8,
         "sfr_median_price_per_sqft": 186.5,
         "sfr_pct_of_original_price": 95.2,
         "sfr_days_on_market": 49.6,
         "sfr_months_supply": 4.3,
-        "sfr_inventory": 638.9,
-        "sfr_closed_sales_12mo": 1798,
+        "sfr_inventory": 638.6,
+        "sfr_closed_sales_12mo": 1800,
         "market_condition": "balanced",
         "condo_median_price": 211218.8,
         "condo_closed_sales_12mo": 6,
@@ -3160,10 +3160,10 @@
             "label": "Starter",
             "min": 0,
             "max": 399999,
-            "median_sale_price": 323999,
+            "median_sale_price": 324114,
             "price_per_sqft": 184.8,
-            "sqft": 1753,
-            "closed_sales": 1142
+            "sqft": 1754,
+            "closed_sales": 1143
           },
           "typical": {
             "label": "Typical",
@@ -3178,10 +3178,10 @@
             "label": "Move-up",
             "min": 700000,
             "max": 999999,
-            "median_sale_price": 798729,
-            "price_per_sqft": 273.1,
-            "sqft": 2925,
-            "closed_sales": 60
+            "median_sale_price": 797813,
+            "price_per_sqft": 271.8,
+            "sqft": 2935,
+            "closed_sales": 61
           },
           "luxury": {
             "label": "Luxury",
@@ -3274,7 +3274,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -3317,7 +3317,7 @@
         "sfr_pct_of_original_price": 97.1,
         "sfr_days_on_market": 38.3,
         "sfr_months_supply": 4.9,
-        "sfr_inventory": 182.4,
+        "sfr_inventory": 182.8,
         "sfr_closed_sales_12mo": 420,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -3445,7 +3445,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -3487,8 +3487,8 @@
         "sfr_median_price_per_sqft": 294.6,
         "sfr_pct_of_original_price": 97.1,
         "sfr_days_on_market": 30.3,
-        "sfr_months_supply": 3.4,
-        "sfr_inventory": 12.3,
+        "sfr_months_supply": 3.5,
+        "sfr_inventory": 12.6,
         "sfr_closed_sales_12mo": 51,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -3627,7 +3627,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "estimate"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -3670,7 +3670,7 @@
         "sfr_pct_of_original_price": 96.3,
         "sfr_days_on_market": 30.3,
         "sfr_months_supply": 3.6,
-        "sfr_inventory": 73.3,
+        "sfr_inventory": 73.4,
         "sfr_closed_sales_12mo": 246,
         "market_condition": "balanced",
         "condo_median_price": 172190,
@@ -3798,7 +3798,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -3841,7 +3841,7 @@
         "sfr_pct_of_original_price": 97.5,
         "sfr_days_on_market": 22.6,
         "sfr_months_supply": 2.4,
-        "sfr_inventory": 78.1,
+        "sfr_inventory": 78.2,
         "sfr_closed_sales_12mo": 387,
         "market_condition": "seller",
         "condo_median_price": 279975,
@@ -3969,7 +3969,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -4012,7 +4012,7 @@
         "sfr_pct_of_original_price": 95.1,
         "sfr_days_on_market": 50.5,
         "sfr_months_supply": 4,
-        "sfr_inventory": 47.4,
+        "sfr_inventory": 47.3,
         "sfr_closed_sales_12mo": 142,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -4138,7 +4138,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -4303,7 +4303,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -4345,8 +4345,8 @@
         "sfr_median_price_per_sqft": 169.4,
         "sfr_pct_of_original_price": 94.2,
         "sfr_days_on_market": 63.5,
-        "sfr_months_supply": 4.8,
-        "sfr_inventory": 177.4,
+        "sfr_months_supply": 4.9,
+        "sfr_inventory": 177.6,
         "sfr_closed_sales_12mo": 390,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -4450,14 +4450,14 @@
         "osm_fetch_date": "2026-05-19"
       },
       "scores": {
-        "family_score": 72,
+        "family_score": 71,
         "value_score": 98,
         "sub_scores": {
           "education": 88,
           "safety": 87,
           "family_community": 54,
           "commute": 36,
-          "market_stability": 98
+          "market_stability": 97
         },
         "amenity_ranks": {
           "parks_count": 16,
@@ -4474,7 +4474,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -4516,8 +4516,8 @@
         "sfr_median_price_per_sqft": 234.3,
         "sfr_pct_of_original_price": 97.4,
         "sfr_days_on_market": 25.2,
-        "sfr_months_supply": 2.8,
-        "sfr_inventory": 216,
+        "sfr_months_supply": 2.9,
+        "sfr_inventory": 216.5,
         "sfr_closed_sales_12mo": 919,
         "market_condition": "seller",
         "condo_median_price": 1524375,
@@ -4665,7 +4665,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -4703,13 +4703,13 @@
       },
       "market": {
         "sfr_median_price": 317638.3,
-        "sfr_avg_price": 340563.8,
+        "sfr_avg_price": 340499.3,
         "sfr_median_price_per_sqft": 151,
         "sfr_pct_of_original_price": 93.9,
         "sfr_days_on_market": 58.3,
         "sfr_months_supply": 5.6,
-        "sfr_inventory": 809.3,
-        "sfr_closed_sales_12mo": 1583,
+        "sfr_inventory": 809.8,
+        "sfr_closed_sales_12mo": 1586,
         "market_condition": "balanced",
         "condo_median_price": null,
         "condo_closed_sales_12mo": 0,
@@ -4723,7 +4723,7 @@
             "median_sale_price": 294138,
             "price_per_sqft": 149.4,
             "sqft": 1969,
-            "closed_sales": 1202
+            "closed_sales": 1205
           },
           "typical": {
             "label": "Typical",
@@ -4836,7 +4836,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -4873,14 +4873,14 @@
         "ws_link": "https://www.walkscore.com/score/Fort-Worth-TX/lat=32.7555/lng=-97.3308/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 336328.6,
-        "sfr_avg_price": 395430.8,
+        "sfr_median_price": 336266,
+        "sfr_avg_price": 395404.6,
         "sfr_median_price_per_sqft": 174.2,
         "sfr_pct_of_original_price": 96.7,
         "sfr_days_on_market": 36.4,
         "sfr_months_supply": 3.9,
-        "sfr_inventory": 3429,
-        "sfr_closed_sales_12mo": 10609,
+        "sfr_inventory": 3432.4,
+        "sfr_closed_sales_12mo": 10619,
         "market_condition": "balanced",
         "condo_median_price": 280718.8,
         "condo_closed_sales_12mo": 200,
@@ -4892,9 +4892,9 @@
             "min": 0,
             "max": 399999,
             "median_sale_price": 302285,
-            "price_per_sqft": 169.4,
-            "sqft": 1784,
-            "closed_sales": 7501
+            "price_per_sqft": 169.5,
+            "sqft": 1783,
+            "closed_sales": 7509
           },
           "typical": {
             "label": "Typical",
@@ -4903,16 +4903,16 @@
             "median_sale_price": 483376,
             "price_per_sqft": 182.3,
             "sqft": 2652,
-            "closed_sales": 2447
+            "closed_sales": 2448
           },
           "moveup": {
             "label": "Move-up",
             "min": 700000,
             "max": 999999,
-            "median_sale_price": 792542,
-            "price_per_sqft": 242.3,
-            "sqft": 3271,
-            "closed_sales": 394
+            "median_sale_price": 792376,
+            "price_per_sqft": 242.6,
+            "sqft": 3266,
+            "closed_sales": 395
           },
           "luxury": {
             "label": "Luxury",
@@ -4969,7 +4969,7 @@
         ]
       },
       "quiz": {
-        "sfr_median_price": 336328.6,
+        "sfr_median_price": 336266,
         "overall_isd_grade": 8,
         "academics_isd_grade": 8,
         "pct_households_with_children": 36.1,
@@ -5037,7 +5037,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -5075,13 +5075,13 @@
       },
       "market": {
         "sfr_median_price": 667380.5,
-        "sfr_avg_price": 800874.6,
-        "sfr_median_price_per_sqft": 228.6,
+        "sfr_avg_price": 800724.3,
+        "sfr_median_price_per_sqft": 228.7,
         "sfr_pct_of_original_price": 95.6,
         "sfr_days_on_market": 37.5,
         "sfr_months_supply": 4.6,
         "sfr_inventory": 835.3,
-        "sfr_closed_sales_12mo": 2148,
+        "sfr_closed_sales_12mo": 2150,
         "market_condition": "balanced",
         "condo_median_price": 711976.5,
         "condo_closed_sales_12mo": 4,
@@ -5101,19 +5101,19 @@
             "label": "Typical",
             "min": 400000,
             "max": 699999,
-            "median_sale_price": 535616,
+            "median_sale_price": 535491,
             "price_per_sqft": 215.8,
-            "sqft": 2482,
-            "closed_sales": 979
+            "sqft": 2481,
+            "closed_sales": 980
           },
           "moveup": {
             "label": "Move-up",
             "min": 700000,
             "max": 999999,
             "median_sale_price": 808730,
-            "price_per_sqft": 221.6,
-            "sqft": 3650,
-            "closed_sales": 563
+            "price_per_sqft": 221.7,
+            "sqft": 3648,
+            "closed_sales": 564
           },
           "luxury": {
             "label": "Luxury",
@@ -5223,7 +5223,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -5260,14 +5260,14 @@
         "ws_link": "https://www.walkscore.com/score/Garland-TX/lat=32.9126/lng=-96.6389/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 304808.3,
-        "sfr_avg_price": 326389.3,
+        "sfr_median_price": 304908.3,
+        "sfr_avg_price": 326415,
         "sfr_median_price_per_sqft": 175.6,
         "sfr_pct_of_original_price": 96,
         "sfr_days_on_market": 31.1,
         "sfr_months_supply": 3.8,
-        "sfr_inventory": 522.8,
-        "sfr_closed_sales_12mo": 1644,
+        "sfr_inventory": 522.9,
+        "sfr_closed_sales_12mo": 1645,
         "market_condition": "balanced",
         "condo_median_price": 128245.8,
         "condo_closed_sales_12mo": 26,
@@ -5281,7 +5281,7 @@
             "median_sale_price": 283806,
             "price_per_sqft": 174.8,
             "sqft": 1624,
-            "closed_sales": 1306
+            "closed_sales": 1307
           },
           "typical": {
             "label": "Typical",
@@ -5315,7 +5315,7 @@
         "split_isd": false
       },
       "quiz": {
-        "sfr_median_price": 304808.3,
+        "sfr_median_price": 304908.3,
         "overall_isd_grade": 11,
         "academics_isd_grade": 10,
         "pct_households_with_children": 37.9,
@@ -5383,7 +5383,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -5426,12 +5426,12 @@
         "sfr_pct_of_original_price": 97.3,
         "sfr_days_on_market": 26.9,
         "sfr_months_supply": 3.3,
-        "sfr_inventory": 308.9,
-        "sfr_closed_sales_12mo": 1159,
+        "sfr_inventory": 310.7,
+        "sfr_closed_sales_12mo": 1158,
         "market_condition": "balanced",
-        "condo_median_price": 143408.3,
-        "condo_closed_sales_12mo": 7,
-        "condo_days_on_market": 128.3,
+        "condo_median_price": 140908.3,
+        "condo_closed_sales_12mo": 8,
+        "condo_days_on_market": 133.7,
         "condo_months_supply": 4.9,
         "tiers": {
           "starter": {
@@ -5447,10 +5447,10 @@
             "label": "Typical",
             "min": 400000,
             "max": 699999,
-            "median_sale_price": 472710,
-            "price_per_sqft": 168,
-            "sqft": 2814,
-            "closed_sales": 371
+            "median_sale_price": 472252,
+            "price_per_sqft": 167.9,
+            "sqft": 2813,
+            "closed_sales": 370
           },
           "moveup": {
             "label": "Move-up",
@@ -5580,7 +5580,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -5623,7 +5623,7 @@
         "sfr_pct_of_original_price": 98.1,
         "sfr_days_on_market": 20.4,
         "sfr_months_supply": 2.2,
-        "sfr_inventory": 85.3,
+        "sfr_inventory": 84.8,
         "sfr_closed_sales_12mo": 441,
         "market_condition": "seller",
         "condo_median_price": 431541.7,
@@ -5749,7 +5749,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -5786,14 +5786,14 @@
         "ws_link": "https://www.walkscore.com/score/Haslet-TX/lat=32.9679/lng=-97.3467/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 498728.9,
-        "sfr_avg_price": 548854.2,
+        "sfr_median_price": 500187.3,
+        "sfr_avg_price": 549430.6,
         "sfr_median_price_per_sqft": 191.7,
         "sfr_pct_of_original_price": 96.4,
-        "sfr_days_on_market": 56.5,
+        "sfr_days_on_market": 56.4,
         "sfr_months_supply": 4.4,
-        "sfr_inventory": 152.1,
-        "sfr_closed_sales_12mo": 437,
+        "sfr_inventory": 151.9,
+        "sfr_closed_sales_12mo": 438,
         "market_condition": "balanced",
         "condo_median_price": null,
         "condo_closed_sales_12mo": 0,
@@ -5822,10 +5822,10 @@
             "label": "Move-up",
             "min": 700000,
             "max": 999999,
-            "median_sale_price": 790820,
-            "price_per_sqft": 229.3,
-            "sqft": 3449,
-            "closed_sales": 86
+            "median_sale_price": 790422,
+            "price_per_sqft": 230.6,
+            "sqft": 3428,
+            "closed_sales": 87
           },
           "luxury": {
             "label": "Luxury",
@@ -5862,7 +5862,7 @@
         ]
       },
       "quiz": {
-        "sfr_median_price": 498728.9,
+        "sfr_median_price": 500187.3,
         "overall_isd_grade": 11,
         "academics_isd_grade": 10,
         "pct_households_with_children": 37.3,
@@ -5930,7 +5930,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "estimate"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -5973,7 +5973,7 @@
         "sfr_pct_of_original_price": 93.4,
         "sfr_days_on_market": 73.9,
         "sfr_months_supply": 7.7,
-        "sfr_inventory": 160.5,
+        "sfr_inventory": 161.2,
         "sfr_closed_sales_12mo": 282,
         "market_condition": "buyer",
         "condo_median_price": 314901,
@@ -6099,7 +6099,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -6141,8 +6141,8 @@
         "sfr_median_price_per_sqft": 835.5,
         "sfr_pct_of_original_price": 93.7,
         "sfr_days_on_market": 52.9,
-        "sfr_months_supply": 4.1,
-        "sfr_inventory": 27,
+        "sfr_months_supply": 4.2,
+        "sfr_inventory": 27.4,
         "sfr_closed_sales_12mo": 85,
         "market_condition": "balanced",
         "condo_median_price": 1286766.7,
@@ -6251,7 +6251,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -6421,7 +6421,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -6458,14 +6458,14 @@
         "ws_link": "https://www.walkscore.com/score/Hurst-TX/lat=32.8232/lng=-97.1883/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 365922.8,
-        "sfr_avg_price": 416054.3,
-        "sfr_median_price_per_sqft": 199.2,
+        "sfr_median_price": 365631.1,
+        "sfr_avg_price": 415564.8,
+        "sfr_median_price_per_sqft": 199.1,
         "sfr_pct_of_original_price": 97.7,
-        "sfr_days_on_market": 24.1,
-        "sfr_months_supply": 2.1,
+        "sfr_days_on_market": 23.9,
+        "sfr_months_supply": 2.2,
         "sfr_inventory": 73.3,
-        "sfr_closed_sales_12mo": 404,
+        "sfr_closed_sales_12mo": 405,
         "market_condition": "seller",
         "condo_median_price": 177523.3,
         "condo_closed_sales_12mo": 6,
@@ -6476,10 +6476,10 @@
             "label": "Starter",
             "min": 0,
             "max": 399999,
-            "median_sale_price": 312519,
-            "price_per_sqft": 190.1,
-            "sqft": 1644,
-            "closed_sales": 246
+            "median_sale_price": 313113,
+            "price_per_sqft": 189.6,
+            "sqft": 1651,
+            "closed_sales": 247
           },
           "typical": {
             "label": "Typical",
@@ -6523,7 +6523,7 @@
         "split_isd": false
       },
       "quiz": {
-        "sfr_median_price": 365922.8,
+        "sfr_median_price": 365631.1,
         "overall_isd_grade": 13,
         "academics_isd_grade": 12,
         "pct_households_with_children": 31.1,
@@ -6574,7 +6574,7 @@
           "safety": 77,
           "family_community": 58,
           "commute": 53,
-          "market_stability": 90
+          "market_stability": 93
         },
         "amenity_ranks": {
           "parks_count": 29,
@@ -6591,7 +6591,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -6634,12 +6634,12 @@
         "sfr_pct_of_original_price": 96.3,
         "sfr_days_on_market": 28.3,
         "sfr_months_supply": 4,
-        "sfr_inventory": 302.1,
+        "sfr_inventory": 304.3,
         "sfr_closed_sales_12mo": 897,
         "market_condition": "balanced",
-        "condo_median_price": 229606.3,
-        "condo_closed_sales_12mo": 119,
-        "condo_days_on_market": 47.5,
+        "condo_median_price": 228710.4,
+        "condo_closed_sales_12mo": 120,
+        "condo_days_on_market": 47.2,
         "condo_months_supply": 7.4,
         "tiers": {
           "starter": {
@@ -6760,7 +6760,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -6941,7 +6941,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -6984,7 +6984,7 @@
         "sfr_pct_of_original_price": 97.6,
         "sfr_days_on_market": 30.6,
         "sfr_months_supply": 4,
-        "sfr_inventory": 99.5,
+        "sfr_inventory": 100.3,
         "sfr_closed_sales_12mo": 287,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -7107,7 +7107,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -7150,7 +7150,7 @@
         "sfr_pct_of_original_price": 97.6,
         "sfr_days_on_market": 29.4,
         "sfr_months_supply": 2.5,
-        "sfr_inventory": 35.8,
+        "sfr_inventory": 35.5,
         "sfr_closed_sales_12mo": 173,
         "market_condition": "seller",
         "condo_median_price": null,
@@ -7289,7 +7289,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -7327,13 +7327,13 @@
       },
       "market": {
         "sfr_median_price": 340715.1,
-        "sfr_avg_price": 364925.8,
-        "sfr_median_price_per_sqft": 162.2,
+        "sfr_avg_price": 365297,
+        "sfr_median_price_per_sqft": 162.3,
         "sfr_pct_of_original_price": 94.1,
         "sfr_days_on_market": 77.4,
         "sfr_months_supply": 3.6,
-        "sfr_inventory": 227.6,
-        "sfr_closed_sales_12mo": 692,
+        "sfr_inventory": 228,
+        "sfr_closed_sales_12mo": 694,
         "market_condition": "balanced",
         "condo_median_price": null,
         "condo_closed_sales_12mo": 0,
@@ -7347,16 +7347,16 @@
             "median_sale_price": 319668,
             "price_per_sqft": 161.7,
             "sqft": 1977,
-            "closed_sales": 506
+            "closed_sales": 507
           },
           "typical": {
             "label": "Typical",
             "min": 400000,
             "max": 699999,
-            "median_sale_price": 460271,
-            "price_per_sqft": 164.2,
-            "sqft": 2803,
-            "closed_sales": 181
+            "median_sale_price": 464650,
+            "price_per_sqft": 165.3,
+            "sqft": 2811,
+            "closed_sales": 182
           },
           "moveup": {
             "label": "Move-up",
@@ -7455,7 +7455,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "partial"
       }
     },
@@ -7498,13 +7498,13 @@
         "sfr_pct_of_original_price": 97.3,
         "sfr_days_on_market": 25.4,
         "sfr_months_supply": 3,
-        "sfr_inventory": 193.6,
+        "sfr_inventory": 193.2,
         "sfr_closed_sales_12mo": 760,
         "market_condition": "balanced",
         "condo_median_price": 330232.2,
         "condo_closed_sales_12mo": 12,
         "condo_days_on_market": 66,
-        "condo_months_supply": 4.3,
+        "condo_months_supply": 4.1,
         "tiers": {
           "starter": {
             "label": "Starter",
@@ -7624,7 +7624,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -7661,14 +7661,14 @@
         "ws_link": "https://www.walkscore.com/score/Little-Elm-TX/lat=33.1629/lng=-96.9375/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 395998,
-        "sfr_avg_price": 427196.7,
-        "sfr_median_price_per_sqft": 175,
+        "sfr_median_price": 395664.7,
+        "sfr_avg_price": 427023.6,
+        "sfr_median_price_per_sqft": 174.9,
         "sfr_pct_of_original_price": 93.9,
         "sfr_days_on_market": 56.8,
         "sfr_months_supply": 5.2,
-        "sfr_inventory": 492,
-        "sfr_closed_sales_12mo": 1031,
+        "sfr_inventory": 492.7,
+        "sfr_closed_sales_12mo": 1032,
         "market_condition": "balanced",
         "condo_median_price": null,
         "condo_closed_sales_12mo": 0,
@@ -7679,10 +7679,10 @@
             "label": "Starter",
             "min": 0,
             "max": 399999,
-            "median_sale_price": 338499,
+            "median_sale_price": 338291,
             "price_per_sqft": 173.7,
-            "sqft": 1949,
-            "closed_sales": 540
+            "sqft": 1948,
+            "closed_sales": 541
           },
           "typical": {
             "label": "Typical",
@@ -7733,7 +7733,7 @@
         ]
       },
       "quiz": {
-        "sfr_median_price": 395998,
+        "sfr_median_price": 395664.7,
         "overall_isd_grade": 9,
         "academics_isd_grade": 10,
         "pct_households_with_children": 51.4,
@@ -7801,7 +7801,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -7844,7 +7844,7 @@
         "sfr_pct_of_original_price": 94.2,
         "sfr_days_on_market": 64.4,
         "sfr_months_supply": 5.4,
-        "sfr_inventory": 68.2,
+        "sfr_inventory": 68.1,
         "sfr_closed_sales_12mo": 143,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -7971,7 +7971,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -8009,13 +8009,13 @@
       },
       "market": {
         "sfr_median_price": 481766.7,
-        "sfr_avg_price": 501340.9,
-        "sfr_median_price_per_sqft": 182.6,
+        "sfr_avg_price": 501152.6,
+        "sfr_median_price_per_sqft": 182.7,
         "sfr_pct_of_original_price": 95.8,
         "sfr_days_on_market": 43,
         "sfr_months_supply": 3.4,
-        "sfr_inventory": 317.8,
-        "sfr_closed_sales_12mo": 1063,
+        "sfr_inventory": 318.4,
+        "sfr_closed_sales_12mo": 1065,
         "market_condition": "balanced",
         "condo_median_price": 429789.5,
         "condo_closed_sales_12mo": 8,
@@ -8026,19 +8026,19 @@
             "label": "Starter",
             "min": 0,
             "max": 399999,
-            "median_sale_price": 337350,
-            "price_per_sqft": 179,
-            "sqft": 1885,
-            "closed_sales": 323
+            "median_sale_price": 336767,
+            "price_per_sqft": 179.1,
+            "sqft": 1880,
+            "closed_sales": 324
           },
           "typical": {
             "label": "Typical",
             "min": 400000,
             "max": 699999,
-            "median_sale_price": 520283,
+            "median_sale_price": 520158,
             "price_per_sqft": 181.9,
             "sqft": 2860,
-            "closed_sales": 631
+            "closed_sales": 632
           },
           "moveup": {
             "label": "Move-up",
@@ -8140,7 +8140,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -8177,14 +8177,14 @@
         "ws_link": "https://www.walkscore.com/score/McKinney-TX/lat=33.1972/lng=-96.6397/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 507883.6,
-        "sfr_avg_price": 552429.3,
-        "sfr_median_price_per_sqft": 205.9,
+        "sfr_median_price": 508108,
+        "sfr_avg_price": 552490.8,
+        "sfr_median_price_per_sqft": 206,
         "sfr_pct_of_original_price": 95.1,
         "sfr_days_on_market": 42.8,
         "sfr_months_supply": 3.6,
-        "sfr_inventory": 992.3,
-        "sfr_closed_sales_12mo": 3082,
+        "sfr_inventory": 991.9,
+        "sfr_closed_sales_12mo": 3086,
         "market_condition": "balanced",
         "condo_median_price": 423166.7,
         "condo_closed_sales_12mo": 34,
@@ -8204,10 +8204,10 @@
             "label": "Typical",
             "min": 400000,
             "max": 699999,
-            "median_sale_price": 526861,
-            "price_per_sqft": 202,
-            "sqft": 2608,
-            "closed_sales": 1880
+            "median_sale_price": 527069,
+            "price_per_sqft": 202.3,
+            "sqft": 2605,
+            "closed_sales": 1884
           },
           "moveup": {
             "label": "Move-up",
@@ -8268,7 +8268,7 @@
         ]
       },
       "quiz": {
-        "sfr_median_price": 507883.6,
+        "sfr_median_price": 508108,
         "overall_isd_grade": 12,
         "academics_isd_grade": 12,
         "pct_households_with_children": 42.8,
@@ -8336,7 +8336,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -8379,7 +8379,7 @@
         "sfr_pct_of_original_price": 94.7,
         "sfr_days_on_market": 49.8,
         "sfr_months_supply": 5.1,
-        "sfr_inventory": 177.5,
+        "sfr_inventory": 177.6,
         "sfr_closed_sales_12mo": 406,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -8496,7 +8496,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -8533,14 +8533,14 @@
         "ws_link": "https://www.walkscore.com/score/Mesquite-TX/lat=32.7668/lng=-96.5992/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 282104.2,
-        "sfr_avg_price": 295173.5,
-        "sfr_median_price_per_sqft": 161.2,
+        "sfr_median_price": 282125,
+        "sfr_avg_price": 295463.7,
+        "sfr_median_price_per_sqft": 161.1,
         "sfr_pct_of_original_price": 95.6,
-        "sfr_days_on_market": 39.5,
+        "sfr_days_on_market": 39.6,
         "sfr_months_supply": 4.4,
-        "sfr_inventory": 514.8,
-        "sfr_closed_sales_12mo": 1363,
+        "sfr_inventory": 515.6,
+        "sfr_closed_sales_12mo": 1365,
         "market_condition": "balanced",
         "condo_median_price": 130993.8,
         "condo_closed_sales_12mo": 1,
@@ -8560,10 +8560,10 @@
             "label": "Typical",
             "min": 400000,
             "max": 699999,
-            "median_sale_price": 476835,
-            "price_per_sqft": 168.3,
-            "sqft": 2833,
-            "closed_sales": 149
+            "median_sale_price": 475006,
+            "price_per_sqft": 167.9,
+            "sqft": 2829,
+            "closed_sales": 151
           },
           "moveup": {
             "label": "Move-up",
@@ -8589,7 +8589,7 @@
         "split_isd": false
       },
       "quiz": {
-        "sfr_median_price": 282104.2,
+        "sfr_median_price": 282125,
         "overall_isd_grade": 9,
         "academics_isd_grade": 9,
         "pct_households_with_children": 38.7,
@@ -8657,7 +8657,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -8694,14 +8694,14 @@
         "ws_link": "https://www.walkscore.com/score/Midlothian-TX/lat=32.4824/lng=-97.0058/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 489230,
-        "sfr_avg_price": 519077.4,
-        "sfr_median_price_per_sqft": 189.4,
+        "sfr_median_price": 489646.7,
+        "sfr_avg_price": 519755.3,
+        "sfr_median_price_per_sqft": 189.5,
         "sfr_pct_of_original_price": 95.3,
         "sfr_days_on_market": 65.3,
         "sfr_months_supply": 4.5,
-        "sfr_inventory": 370.7,
-        "sfr_closed_sales_12mo": 939,
+        "sfr_inventory": 371.1,
+        "sfr_closed_sales_12mo": 941,
         "market_condition": "balanced",
         "condo_median_price": null,
         "condo_closed_sales_12mo": 0,
@@ -8724,16 +8724,16 @@
             "median_sale_price": 505227,
             "price_per_sqft": 184.7,
             "sqft": 2735,
-            "closed_sales": 626
+            "closed_sales": 627
           },
           "moveup": {
             "label": "Move-up",
             "min": 700000,
             "max": 999999,
-            "median_sale_price": 764222,
-            "price_per_sqft": 236.3,
-            "sqft": 3234,
-            "closed_sales": 85
+            "median_sale_price": 765052,
+            "price_per_sqft": 236.1,
+            "sqft": 3240,
+            "closed_sales": 86
           },
           "luxury": {
             "label": "Luxury",
@@ -8758,7 +8758,7 @@
         "split_isd": false
       },
       "quiz": {
-        "sfr_median_price": 489230,
+        "sfr_median_price": 489646.7,
         "overall_isd_grade": 11,
         "academics_isd_grade": 11,
         "pct_households_with_children": 48,
@@ -8826,7 +8826,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -8869,7 +8869,7 @@
         "sfr_pct_of_original_price": 95.7,
         "sfr_days_on_market": 41,
         "sfr_months_supply": 4.3,
-        "sfr_inventory": 56.3,
+        "sfr_inventory": 56.6,
         "sfr_closed_sales_12mo": 169,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -9009,7 +9009,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -9052,7 +9052,7 @@
         "sfr_pct_of_original_price": 98,
         "sfr_days_on_market": 22.1,
         "sfr_months_supply": 2.8,
-        "sfr_inventory": 170.4,
+        "sfr_inventory": 170.3,
         "sfr_closed_sales_12mo": 716,
         "market_condition": "seller",
         "condo_median_price": 274799.5,
@@ -9191,7 +9191,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -9234,7 +9234,7 @@
         "sfr_pct_of_original_price": 93.6,
         "sfr_days_on_market": 64.3,
         "sfr_months_supply": 5.3,
-        "sfr_inventory": 180.9,
+        "sfr_inventory": 181.5,
         "sfr_closed_sales_12mo": 407,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -9377,7 +9377,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -9419,8 +9419,8 @@
         "sfr_median_price_per_sqft": 217.2,
         "sfr_pct_of_original_price": 96.7,
         "sfr_days_on_market": 28.6,
-        "sfr_months_supply": 3,
-        "sfr_inventory": 567.1,
+        "sfr_months_supply": 3.1,
+        "sfr_inventory": 568.8,
         "sfr_closed_sales_12mo": 2192,
         "market_condition": "balanced",
         "condo_median_price": 239377.1,
@@ -9558,7 +9558,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -9601,7 +9601,7 @@
         "sfr_pct_of_original_price": 94.6,
         "sfr_days_on_market": 39.1,
         "sfr_months_supply": 3.5,
-        "sfr_inventory": 654.7,
+        "sfr_inventory": 655.7,
         "sfr_closed_sales_12mo": 2324,
         "market_condition": "balanced",
         "condo_median_price": 288666.7,
@@ -9709,7 +9709,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -9746,14 +9746,14 @@
         "ws_link": "https://www.walkscore.com/score/Prosper-TX/lat=33.2362/lng=-96.8012/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 832725,
-        "sfr_avg_price": 923418.6,
+        "sfr_median_price": 837808.3,
+        "sfr_avg_price": 924259.7,
         "sfr_median_price_per_sqft": 235.8,
         "sfr_pct_of_original_price": 93.1,
-        "sfr_days_on_market": 63.8,
+        "sfr_days_on_market": 63.3,
         "sfr_months_supply": 6.1,
-        "sfr_inventory": 386.7,
-        "sfr_closed_sales_12mo": 730,
+        "sfr_inventory": 386.5,
+        "sfr_closed_sales_12mo": 732,
         "market_condition": "buyer",
         "condo_median_price": 588000,
         "condo_closed_sales_12mo": 2,
@@ -9782,19 +9782,19 @@
             "label": "Move-up",
             "min": 700000,
             "max": 999999,
-            "median_sale_price": 835161,
+            "median_sale_price": 837911,
             "price_per_sqft": 229.8,
-            "sqft": 3634,
-            "closed_sales": 303
+            "sqft": 3646,
+            "closed_sales": 304
           },
           "luxury": {
             "label": "Luxury",
             "min": 1000000,
             "max": null,
-            "median_sale_price": 1272831,
-            "price_per_sqft": 294.8,
-            "sqft": 4318,
-            "closed_sales": 220
+            "median_sale_price": 1272259,
+            "price_per_sqft": 294.3,
+            "sqft": 4323,
+            "closed_sales": 221
           }
         }
       },
@@ -9822,7 +9822,7 @@
         ]
       },
       "quiz": {
-        "sfr_median_price": 832725,
+        "sfr_median_price": 837808.3,
         "overall_isd_grade": 13,
         "academics_isd_grade": 13,
         "pct_households_with_children": 57.7,
@@ -9867,7 +9867,7 @@
       },
       "scores": {
         "family_score": 83,
-        "value_score": 70,
+        "value_score": 69,
         "sub_scores": {
           "education": 96,
           "safety": 87,
@@ -9890,7 +9890,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -9933,7 +9933,7 @@
         "sfr_pct_of_original_price": 96.8,
         "sfr_days_on_market": 26.5,
         "sfr_months_supply": 2.9,
-        "sfr_inventory": 228.3,
+        "sfr_inventory": 228.8,
         "sfr_closed_sales_12mo": 911,
         "market_condition": "seller",
         "condo_median_price": 214464.8,
@@ -10059,7 +10059,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -10226,7 +10226,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -10269,13 +10269,13 @@
         "sfr_pct_of_original_price": 93.8,
         "sfr_days_on_market": 60.5,
         "sfr_months_supply": 5.4,
-        "sfr_inventory": 398.6,
+        "sfr_inventory": 399.1,
         "sfr_closed_sales_12mo": 914,
         "market_condition": "balanced",
         "condo_median_price": 252162.5,
         "condo_closed_sales_12mo": 27,
         "condo_days_on_market": 74.3,
-        "condo_months_supply": 11.6,
+        "condo_months_supply": 11.7,
         "tiers": {
           "starter": {
             "label": "Starter",
@@ -10395,7 +10395,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -10438,7 +10438,7 @@
         "sfr_pct_of_original_price": 95.7,
         "sfr_days_on_market": 43.1,
         "sfr_months_supply": 5,
-        "sfr_inventory": 311.3,
+        "sfr_inventory": 312.1,
         "sfr_closed_sales_12mo": 737,
         "market_condition": "balanced",
         "condo_median_price": 318750,
@@ -10567,7 +10567,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -10610,7 +10610,7 @@
         "sfr_pct_of_original_price": 93.4,
         "sfr_days_on_market": 73.4,
         "sfr_months_supply": 6.6,
-        "sfr_inventory": 471.8,
+        "sfr_inventory": 473.3,
         "sfr_closed_sales_12mo": 848,
         "market_condition": "buyer",
         "condo_median_price": null,
@@ -10727,7 +10727,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -10770,7 +10770,7 @@
         "sfr_pct_of_original_price": 95.7,
         "sfr_days_on_market": 41.5,
         "sfr_months_supply": 4.3,
-        "sfr_inventory": 90.8,
+        "sfr_inventory": 91.1,
         "sfr_closed_sales_12mo": 261,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -10909,7 +10909,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -10952,7 +10952,7 @@
         "sfr_pct_of_original_price": 97.3,
         "sfr_days_on_market": 24.3,
         "sfr_months_supply": 2.9,
-        "sfr_inventory": 62.3,
+        "sfr_inventory": 62.9,
         "sfr_closed_sales_12mo": 250,
         "market_condition": "seller",
         "condo_median_price": null,
@@ -11070,7 +11070,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -11230,7 +11230,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -11273,7 +11273,7 @@
         "sfr_pct_of_original_price": 96.2,
         "sfr_days_on_market": 34.9,
         "sfr_months_supply": 3.2,
-        "sfr_inventory": 128.7,
+        "sfr_inventory": 128.8,
         "sfr_closed_sales_12mo": 472,
         "market_condition": "balanced",
         "condo_median_price": null,
@@ -11411,7 +11411,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -11454,7 +11454,7 @@
         "sfr_pct_of_original_price": 96.8,
         "sfr_days_on_market": 22.3,
         "sfr_months_supply": 2.2,
-        "sfr_inventory": 38.9,
+        "sfr_inventory": 39.3,
         "sfr_closed_sales_12mo": 196,
         "market_condition": "seller",
         "condo_median_price": 650000,
@@ -11588,7 +11588,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -11631,7 +11631,7 @@
         "sfr_pct_of_original_price": 96.1,
         "sfr_days_on_market": 31.9,
         "sfr_months_supply": 3.2,
-        "sfr_inventory": 42.9,
+        "sfr_inventory": 43.1,
         "sfr_closed_sales_12mo": 145,
         "market_condition": "balanced",
         "condo_median_price": 745279.3,
@@ -11750,7 +11750,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -11787,14 +11787,14 @@
         "ws_link": "https://www.walkscore.com/score/Waxahachie-TX/lat=32.3868/lng=-96.8486/?utm_source=whymovetodallas.com&utm_medium=ws_api&utm_campaign=ws_api"
       },
       "market": {
-        "sfr_median_price": 423467.3,
-        "sfr_avg_price": 467698.4,
+        "sfr_median_price": 423508.5,
+        "sfr_avg_price": 467804.8,
         "sfr_median_price_per_sqft": 183,
         "sfr_pct_of_original_price": 96.7,
         "sfr_days_on_market": 46.4,
         "sfr_months_supply": 4.6,
-        "sfr_inventory": 434.9,
-        "sfr_closed_sales_12mo": 1189,
+        "sfr_inventory": 434.8,
+        "sfr_closed_sales_12mo": 1190,
         "market_condition": "balanced",
         "condo_median_price": null,
         "condo_closed_sales_12mo": 0,
@@ -11814,10 +11814,10 @@
             "label": "Typical",
             "min": 400000,
             "max": 699999,
-            "median_sale_price": 497394,
+            "median_sale_price": 497602,
             "price_per_sqft": 184.8,
-            "sqft": 2692,
-            "closed_sales": 573
+            "sqft": 2693,
+            "closed_sales": 574
           },
           "moveup": {
             "label": "Move-up",
@@ -11851,7 +11851,7 @@
         "split_isd": false
       },
       "quiz": {
-        "sfr_median_price": 423467.3,
+        "sfr_median_price": 423508.5,
         "overall_isd_grade": 10,
         "academics_isd_grade": 9,
         "pct_households_with_children": 38.4,
@@ -11919,7 +11919,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -12088,7 +12088,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "estimate"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     },
@@ -12131,7 +12131,7 @@
         "sfr_pct_of_original_price": 95.8,
         "sfr_days_on_market": 45.2,
         "sfr_months_supply": 4.4,
-        "sfr_inventory": 259,
+        "sfr_inventory": 259.3,
         "sfr_closed_sales_12mo": 689,
         "market_condition": "balanced",
         "condo_median_price": 269500,
@@ -12258,7 +12258,7 @@
           "shopping_total_suburbs": 65,
           "population_source": "census"
         },
-        "computed_date": "2026-11-15T15:19:40.724Z",
+        "computed_date": "2026-11-29T15:19:34.563Z",
         "data_completeness": "full"
       }
     }
