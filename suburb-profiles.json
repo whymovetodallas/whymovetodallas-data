@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-09T05:02:41.814Z",
+    "last_updated": "2026-12-09T15:19:45.709Z",
     "sources": [
       "Census ACS 2023",
       "WalkScore (2026-06-21)",
@@ -7430,24 +7430,24 @@
         "wfh_pct": 11.6
       },
       "niche_city": {
-        "overall": null,
-        "public_schools": null,
-        "crime": null,
-        "housing": null,
-        "nightlife": null,
-        "families": null,
-        "diversity": null,
-        "jobs": null,
-        "weather": null,
-        "cost_of_living": null,
-        "health_fitness": null,
-        "outdoor_activities": null,
-        "commute": null,
-        "scraped_date": "2026-11-08"
+        "overall": "B+",
+        "public_schools": "C",
+        "crime": "B",
+        "housing": "B",
+        "nightlife": "B-",
+        "families": "B+",
+        "diversity": "A-",
+        "jobs": "A",
+        "weather": "B+",
+        "cost_of_living": "B",
+        "health_fitness": "B",
+        "outdoor_activities": "C",
+        "commute": "C-",
+        "scraped_date": "2026-12-09"
       },
       "crime": {
-        "niche_crime_grade": null,
-        "niche_crime_numeric": null,
+        "niche_crime_grade": "B",
+        "niche_crime_numeric": 83,
         "fbi_violent_per_100k": null,
         "fbi_property_per_100k": null,
         "fbi_agency_ori": null,
