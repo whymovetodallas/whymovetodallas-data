@@ -12,7 +12,7 @@
     <copyright>Copyright 2026 Kristen Carpentier / Social Agent Group</copyright>
     <managingEditor>Kristen@whymovetodallas.com (Kristen Carpentier)</managingEditor>
     <webMaster>Kristen@whymovetodallas.com (Kristen Carpentier)</webMaster>
-    <lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://whymovetodallas.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
@@ -20,6 +20,17 @@
       <title>Why Move to Dallas</title>
       <link>https://whymovetodallas.com</link>
     </image>
+
+  <item>
+    <title><![CDATA[Dallas Housing Market Crash? Buy Now or Wait?]]></title>
+    <link>https://whymovetodallas.com/blog/dallas-housing-market-crash-buy-or-wait</link>
+    <guid isPermaLink="true">https://whymovetodallas.com/blog/dallas-housing-market-crash-buy-or-wait</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Dallas housing market crash or slowdown? Review DFW county charts, builder incentives and real payment risks to decide whether buying now or waiting fits you.]]></description>
+      <category>Market and Buying</category>
+      <enclosure url="https://whymovetodallas.com/images/blog/dallas-housing-market-crash-buy-or-wait-og.png" type="image/png" length="0" />
+      <media:content url="https://whymovetodallas.com/images/blog/dallas-housing-market-crash-buy-or-wait-og.png" medium="image" />
+  </item>
 
   <item>
     <title><![CDATA[10 DFW Projects to Know Before You Move]]></title>
@@ -41,6 +52,17 @@
       <category>Market and Buying</category>
       <enclosure url="https://whymovetodallas.com/images/blog/buying-a-house-with-an-hoa-texas-og.png" type="image/png" length="0" />
       <media:content url="https://whymovetodallas.com/images/blog/buying-a-house-with-an-hoa-texas-og.png" medium="image" />
+  </item>
+
+  <item>
+    <title><![CDATA[Buying in Plano With Kids: 3 Changes]]></title>
+    <link>https://whymovetodallas.com/blog/plano-texas-changes-buying-with-kids</link>
+    <guid isPermaLink="true">https://whymovetodallas.com/blog/plano-texas-changes-buying-with-kids</guid>
+    <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Buying in Plano with kids? Three changes to check at your address first: the Willow Bend arena district, Senate Bill 840 zoning, and Plano ISD campuses.]]></description>
+      <category>Market and Buying</category>
+      <enclosure url="https://whymovetodallas.com/images/blog/plano-texas-changes-buying-with-kids-og.png" type="image/png" length="0" />
+      <media:content url="https://whymovetodallas.com/images/blog/plano-texas-changes-buying-with-kids-og.png" medium="image" />
   </item>
 
   <item>
@@ -547,28 +569,6 @@
       <category>Suburb Guide</category>
       <enclosure url="https://whymovetodallas.com/images/social-og-image.webp" type="image/webp" length="0" />
       <media:content url="https://whymovetodallas.com/images/social-og-image.webp" medium="image" />
-  </item>
-
-  <item>
-    <title><![CDATA[Northlake Texas: Top Family Communities & Schools]]></title>
-    <link>https://whymovetodallas.com/blog/northlake-texas-top-family-communities-explained</link>
-    <guid isPermaLink="true">https://whymovetodallas.com/blog/northlake-texas-top-family-communities-explained</guid>
-    <pubDate>Sat, 17 Jan 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Explore Northlake, Texas and its top family communities-Pecan Square, Harvest, Highlands of Northlake &amp;amp; Canyon Falls-plus schools, zoning, and what fam]]></description>
-      <category>Suburb Guide</category>
-      <enclosure url="https://i.ytimg.com/vi/JfboYX7shV0/maxresdefault.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://i.ytimg.com/vi/JfboYX7shV0/maxresdefault.jpg" medium="image" />
-  </item>
-
-  <item>
-    <title><![CDATA[Frisco vs Prosper Texas: Which Suburb Is Better For You?]]></title>
-    <link>https://whymovetodallas.com/blog/frisco-vs-prosper-texas-which-suburb-is-better-for-you</link>
-    <guid isPermaLink="true">https://whymovetodallas.com/blog/frisco-vs-prosper-texas-which-suburb-is-better-for-you</guid>
-    <pubDate>Thu, 31 Jul 2025 00:00:00 +0000</pubDate>
-    <description><![CDATA[Comparing Frisco vs Prosper, Texas? Discover the key differences in location, schools, cost of living, and lifestyle to help you choose the best North Dall]]></description>
-      <category>City Comparisons</category>
-      <enclosure url="https://i.ytimg.com/vi/lcMJ1bSwMl4/maxresdefault.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://i.ytimg.com/vi/lcMJ1bSwMl4/maxresdefault.jpg" medium="image" />
   </item>
 
   </channel>
