@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-06T15:18:50.391Z",
+    "last_updated": "2026-12-09T05:02:41.814Z",
     "sources": [
       "Census ACS 2023",
       "WalkScore (2026-06-21)",
@@ -147,7 +147,7 @@
         "health_fitness": "A",
         "outdoor_activities": "B",
         "commute": "B+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -316,7 +316,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B-",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -449,7 +449,8 @@
         "niche_url": "https://www.niche.com/k12/d/anna-independent-school-district-tx/",
         "tea_rating": "C",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "B"
       },
       "quiz": {
         "sfr_median_price": 347247.3,
@@ -477,7 +478,7 @@
         "health_fitness": "B",
         "outdoor_activities": "B-",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -799,7 +800,8 @@
         "niche_url": "https://www.niche.com/k12/d/arlington-independent-school-district-tx/",
         "tea_rating": "C",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "B"
       },
       "quiz": {
         "sfr_median_price": 333318.2,
@@ -827,7 +829,7 @@
         "health_fitness": "C+",
         "outdoor_activities": "B",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -987,7 +989,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "C+",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -1156,7 +1158,7 @@
         "health_fitness": "C+",
         "outdoor_activities": "C+",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -1289,7 +1291,8 @@
         "niche_url": "https://www.niche.com/k12/d/hurst-euless-bedford-independent-school-district-tx/",
         "tea_rating": "B",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "A"
       },
       "quiz": {
         "sfr_median_price": 389210.3,
@@ -1317,7 +1320,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "C+",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -1486,7 +1489,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "C+",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -1644,7 +1647,8 @@
             "grade": "B",
             "pct": 5
           }
-        ]
+        ],
+        "niche_city_schools_grade": "A+"
       },
       "quiz": {
         "sfr_median_price": 414916.7,
@@ -1672,7 +1676,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B-",
         "commute": "B+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -1814,7 +1818,8 @@
         "niche_url": "https://www.niche.com/k12/d/cedar-hill-independent-school-district-tx/",
         "tea_rating": "C",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "C"
       },
       "quiz": {
         "sfr_median_price": 334091.7,
@@ -1842,7 +1847,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "B",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -2023,7 +2028,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "C+",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -2155,7 +2160,8 @@
         "niche_url": "https://www.niche.com/k12/d/cleburne-independent-school-district-tx/",
         "tea_rating": "C",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "B-"
       },
       "quiz": {
         "sfr_median_price": 279592.3,
@@ -2183,7 +2189,7 @@
         "health_fitness": "C+",
         "outdoor_activities": "B",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -2370,7 +2376,7 @@
         "health_fitness": "A",
         "outdoor_activities": "B-",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B+",
@@ -2556,7 +2562,7 @@
         "health_fitness": "A",
         "outdoor_activities": "B-",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -2743,7 +2749,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "C+",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -2895,7 +2901,7 @@
         "health_fitness": "C+",
         "outdoor_activities": "C+",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -3064,7 +3070,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "B+",
         "commute": "B+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C-",
@@ -3233,7 +3239,7 @@
         "health_fitness": "B",
         "outdoor_activities": "B-",
         "commute": "A-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -3376,7 +3382,8 @@
         "niche_url": "https://www.niche.com/k12/d/desoto-independent-school-district-tx/",
         "tea_rating": "C",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "C"
       },
       "quiz": {
         "sfr_median_price": 346062.3,
@@ -3404,7 +3411,7 @@
         "health_fitness": "B",
         "outdoor_activities": "B-",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -3587,7 +3594,7 @@
         "health_fitness": "A",
         "outdoor_activities": "C+",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B+",
@@ -3729,7 +3736,8 @@
         "niche_url": "https://www.niche.com/k12/d/duncanville-independent-school-district-tx/",
         "tea_rating": "C",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "C+"
       },
       "quiz": {
         "sfr_median_price": 295129.2,
@@ -3757,7 +3765,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "B",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -3899,7 +3907,8 @@
         "niche_url": "https://www.niche.com/k12/d/hurst-euless-bedford-independent-school-district-tx/",
         "tea_rating": "B",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "A+"
       },
       "quiz": {
         "sfr_median_price": 389764.2,
@@ -3927,7 +3936,7 @@
         "health_fitness": "B",
         "outdoor_activities": "C+",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -4097,7 +4106,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B-",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -4267,7 +4276,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B",
         "commute": "B+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -4433,7 +4442,7 @@
         "health_fitness": "B",
         "outdoor_activities": "B-",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B+",
@@ -4624,7 +4633,7 @@
         "health_fitness": "A",
         "outdoor_activities": "B-",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B+",
@@ -4795,7 +4804,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "B",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -4996,7 +5005,7 @@
         "health_fitness": "C+",
         "outdoor_activities": "B-",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -5182,7 +5191,7 @@
         "health_fitness": "A",
         "outdoor_activities": "B-",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -5324,7 +5333,8 @@
         "niche_url": "https://www.niche.com/k12/d/garland-independent-school-district-tx/",
         "tea_rating": "B",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "B+"
       },
       "quiz": {
         "sfr_median_price": 304450,
@@ -5352,7 +5362,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "B",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -5521,7 +5531,8 @@
             "grade": "B-",
             "pct": 2
           }
-        ]
+        ],
+        "niche_city_schools_grade": "B"
       },
       "quiz": {
         "sfr_median_price": 354508.6,
@@ -5549,7 +5560,7 @@
         "health_fitness": "C+",
         "outdoor_activities": "B+",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -5718,7 +5729,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "C+",
         "commute": "B+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -5871,7 +5882,8 @@
             "grade": "A-",
             "pct": 40
           }
-        ]
+        ],
+        "niche_city_schools_grade": "A-"
       },
       "quiz": {
         "sfr_median_price": 517479.3,
@@ -5899,7 +5911,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "C+",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": null,
@@ -6068,7 +6080,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B-",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -6220,7 +6232,7 @@
         "health_fitness": "A+",
         "outdoor_activities": "B+",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -6390,7 +6402,7 @@
         "health_fitness": "A",
         "outdoor_activities": "C+",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B+",
@@ -6532,7 +6544,8 @@
         "niche_url": "https://www.niche.com/k12/d/hurst-euless-bedford-independent-school-district-tx/",
         "tea_rating": "B",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "A"
       },
       "quiz": {
         "sfr_median_price": 363422.8,
@@ -6560,7 +6573,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "C+",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -6701,7 +6714,8 @@
         "niche_url": "https://www.niche.com/k12/d/irving-independent-school-district-tx/",
         "tea_rating": "C",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "B+"
       },
       "quiz": {
         "sfr_median_price": 389197.9,
@@ -6729,7 +6743,7 @@
         "health_fitness": "B",
         "outdoor_activities": "B",
         "commute": "B+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -6910,7 +6924,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B-",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -7081,7 +7095,7 @@
         "health_fitness": "C+",
         "outdoor_activities": "B-",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -7258,7 +7272,7 @@
         "health_fitness": "A",
         "outdoor_activities": "C+",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": null,
@@ -7593,7 +7607,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "B-",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -7770,7 +7784,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "C+",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -7940,7 +7954,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": null,
@@ -8109,7 +8123,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "B",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -8305,7 +8319,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "B-",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -8437,7 +8451,8 @@
         "niche_url": "https://www.niche.com/k12/d/melissa-independent-school-district-tx/",
         "tea_rating": "A",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "A+"
       },
       "quiz": {
         "sfr_median_price": 436197.3,
@@ -8465,7 +8480,7 @@
         "health_fitness": "B",
         "outdoor_activities": "B-",
         "commute": "C-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "A-",
@@ -8598,7 +8613,8 @@
         "niche_url": "https://www.niche.com/k12/d/mesquite-independent-school-district-tx/",
         "tea_rating": "B",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "B"
       },
       "quiz": {
         "sfr_median_price": 281645.8,
@@ -8626,7 +8642,7 @@
         "health_fitness": "C+",
         "outdoor_activities": "B",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -8795,7 +8811,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "B",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -8978,7 +8994,7 @@
         "health_fitness": "A",
         "outdoor_activities": "B",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B+",
@@ -9132,7 +9148,8 @@
             "grade": "A",
             "pct": 20
           }
-        ]
+        ],
+        "niche_city_schools_grade": "A"
       },
       "quiz": {
         "sfr_median_price": 387891.7,
@@ -9160,7 +9177,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "C+",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -9346,7 +9363,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "C-",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -9527,7 +9544,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B-",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -9650,7 +9667,8 @@
         "niche_url": "https://www.niche.com/k12/d/princeton-independent-school-district-tx/",
         "tea_rating": "B",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "B+"
       },
       "quiz": {
         "sfr_median_price": 299045.8,
@@ -9678,7 +9696,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "C",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C",
@@ -9859,7 +9877,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "C+",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B+",
@@ -10000,7 +10018,8 @@
         "niche_url": "https://www.niche.com/k12/d/richardson-independent-school-district-tx/",
         "tea_rating": "C",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "A"
       },
       "quiz": {
         "sfr_median_price": 480478.8,
@@ -10028,7 +10047,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B",
         "commute": "A-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -10195,7 +10214,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "C+",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -10364,7 +10383,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "B",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -10508,7 +10527,8 @@
             "grade": "A",
             "pct": 20
           }
-        ]
+        ],
+        "niche_city_schools_grade": "B+"
       },
       "quiz": {
         "sfr_median_price": 374859.6,
@@ -10536,7 +10556,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "B",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -10696,7 +10716,7 @@
         "health_fitness": "B-",
         "outdoor_activities": "C+",
         "commute": "C",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -10850,7 +10870,8 @@
             "grade": "A+",
             "pct": 40
           }
-        ]
+        ],
+        "niche_city_schools_grade": "B+"
       },
       "quiz": {
         "sfr_median_price": 433414.6,
@@ -10878,7 +10899,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -11011,7 +11032,8 @@
         "niche_url": "https://www.niche.com/k12/d/eagle-mountain-saginaw-independent-school-district-tx/",
         "tea_rating": "C",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": false,
+        "niche_city_schools_grade": "A-"
       },
       "quiz": {
         "sfr_median_price": 302541.7,
@@ -11039,7 +11061,7 @@
         "health_fitness": "B",
         "outdoor_activities": "C",
         "commute": "B",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "C+",
@@ -11199,7 +11221,7 @@
         "health_fitness": "A",
         "outdoor_activities": "B-",
         "commute": "C+",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -11380,7 +11402,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "B-",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -11557,7 +11579,7 @@
         "health_fitness": "A-",
         "outdoor_activities": "C+",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "A-",
@@ -11719,7 +11741,7 @@
         "health_fitness": "A+",
         "outdoor_activities": "B",
         "commute": "A",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B",
@@ -11888,7 +11910,7 @@
         "health_fitness": "C+",
         "outdoor_activities": "B",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
@@ -12057,7 +12079,7 @@
         "health_fitness": "A",
         "outdoor_activities": "B-",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": null,
@@ -12227,7 +12249,7 @@
         "health_fitness": "B+",
         "outdoor_activities": "B",
         "commute": "B-",
-        "scraped_date": "2026-11-08"
+        "scraped_date": "2026-12-09"
       },
       "crime": {
         "niche_crime_grade": "B-",
