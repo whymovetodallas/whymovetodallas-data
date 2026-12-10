@@ -11193,7 +11193,7 @@
         "niche_url": "https://www.niche.com/k12/d/carroll-independent-school-district-tx/",
         "tea_rating": "A",
         "tea_year": "2024-2025",
-        "split_isd": false
+        "split_isd": true
       },
       "quiz": {
         "sfr_median_price": 1403395.8,
