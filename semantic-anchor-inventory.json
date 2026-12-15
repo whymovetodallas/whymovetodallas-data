@@ -1240,7 +1240,7 @@
       "distHtmlPath": "dist/dallas-cost-of-living-calculator.html",
       "canonicalEntityId": "calculator:dallas-cost-of-living",
       "pageFamily": "calculator",
-      "pageSha256": "b5dce457373f20ff6d8bde9490c6f526acdbd2cdfece5b3a8cacc5c013b451aa"
+      "pageSha256": "4988252c1e3d73314ba0623c248aa7bec751189ebe9cea55ce354c69b6316854"
     },
     {
       "distHtmlPath": "dist/dallas-fort-worth-suburbs.html",
@@ -12173,7 +12173,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/dallas-cost-of-living-calculator.html",
       "selector": "[data-wmtd-frame=\"calculator.inputs\"]",
-      "pageSha256": "b5dce457373f20ff6d8bde9490c6f526acdbd2cdfece5b3a8cacc5c013b451aa",
+      "pageSha256": "4988252c1e3d73314ba0623c248aa7bec751189ebe9cea55ce354c69b6316854",
       "buildId": "sha256:6d351d837e148e1d10c33615b52697b122575b3910954859b9402880d952a9ff"
     },
     {
@@ -12185,7 +12185,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/dallas-cost-of-living-calculator.html",
       "selector": "[data-wmtd-frame=\"calculator.results\"]",
-      "pageSha256": "b5dce457373f20ff6d8bde9490c6f526acdbd2cdfece5b3a8cacc5c013b451aa",
+      "pageSha256": "4988252c1e3d73314ba0623c248aa7bec751189ebe9cea55ce354c69b6316854",
       "buildId": "sha256:6d351d837e148e1d10c33615b52697b122575b3910954859b9402880d952a9ff"
     },
     {
