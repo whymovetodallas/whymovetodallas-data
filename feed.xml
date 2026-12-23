@@ -12,7 +12,7 @@
     <copyright>Copyright 2026 Kristen Carpentier / Social Agent Group</copyright>
     <managingEditor>Kristen@whymovetodallas.com (Kristen Carpentier)</managingEditor>
     <webMaster>Kristen@whymovetodallas.com (Kristen Carpentier)</webMaster>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://whymovetodallas.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
@@ -20,6 +20,17 @@
       <title>Why Move to Dallas</title>
       <link>https://whymovetodallas.com</link>
     </image>
+
+  <item>
+    <title><![CDATA[Moving to Keller, Texas? A Weekend Guide]]></title>
+    <link>https://whymovetodallas.com/blog/moving-to-keller-texas</link>
+    <guid isPermaLink="true">https://whymovetodallas.com/blog/moving-to-keller-texas</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Moving to Keller, Texas? Tour four neighborhoods, compare weekday drives to Dallas and Fort Worth, and check school boundaries and costs for each address.]]></description>
+      <category>Market and Buying</category>
+      <enclosure url="https://whymovetodallas.com/images/blog/moving-to-keller-texas-og.png" type="image/png" length="0" />
+      <media:content url="https://whymovetodallas.com/images/blog/moving-to-keller-texas-og.png" medium="image" />
+  </item>
 
   <item>
     <title><![CDATA[Dallas Housing Market Crash? Buy Now or Wait?]]></title>
@@ -558,17 +569,6 @@
       <category>Suburb Guide</category>
       <enclosure url="https://whymovetodallas.com/images/blog/why-are-people-leaving-frisco-texas-hero.webp" type="image/webp" length="0" />
       <media:content url="https://whymovetodallas.com/images/blog/why-are-people-leaving-frisco-texas-hero.webp" medium="image" />
-  </item>
-
-  <item>
-    <title><![CDATA[Best Suburbs for Families in DFW | Schools, Safety &amp; Value]]></title>
-    <link>https://whymovetodallas.com/blog/best-suburbs-for-families-dfw</link>
-    <guid isPermaLink="true">https://whymovetodallas.com/blog/best-suburbs-for-families-dfw</guid>
-    <pubDate>Sat, 23 May 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Moving to Dallas-Fort Worth with kids? Here are the 7 best DFW suburbs for families: matched by school rating, price, safety, and lifestyle. A DFW family relocation specialist's honest guide.]]></description>
-      <category>Suburb Guide</category>
-      <enclosure url="https://whymovetodallas.com/images/social-og-image.webp" type="image/webp" length="0" />
-      <media:content url="https://whymovetodallas.com/images/social-og-image.webp" medium="image" />
   </item>
 
   </channel>
