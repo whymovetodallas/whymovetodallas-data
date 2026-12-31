@@ -27,10 +27,7 @@
 
 # ── 2. Blog URL canonicalization ─────────────────────────────────────────────
 # Old Squarespace blog path → new canonical /blog/ path.
-# The wildcard handles all inbound links, bookmarks, and GSC-indexed URLs.
-# Specific rules MUST come BEFORE the wildcard below.
 /living-in-dallas-texas-blog/plano-texas-pros-and-cons-for-familes  /plano-texas  301
-/living-in-dallas-texas-blog/*  /blog/:splat  301
 /living-in-dallas-texas-blog    /blog          301
 
 
@@ -222,9 +219,6 @@
 /wylie-texas-housing-market-statistics        /wylie-texas        301
 
 
-# ── 8. Old suburb URL pattern safety net ──────────────────────────────────────
-# Catches any inbound links using the retired /dallas-fort-worth-suburbs/[city] path.
-/dallas-fort-worth-suburbs/*  /dallas-fort-worth-suburbs  301
 
 
 # ── 9. Missing blog posts — top GSC traffic, never migrated from Squarespace ──
@@ -277,3 +271,11 @@
 /blog/best-dallas-suburbs-for-families                                      /blog/best-suburbs-for-families-dfw  301
 /blog/most-affordable-dallas-suburbs                                        /blog/affordable-places-to-live-in-dallas-texas  301
 /blog/living-in-little-elm-texas-lakeside-communities-commute-schools        /blog/living-in-little-elm-texas-lake-life-dallas-texas  301
+
+# The wildcard handles all inbound links, bookmarks, and GSC-indexed URLs.
+# Specific rules MUST come BEFORE the wildcard below.
+/living-in-dallas-texas-blog/*  /blog/:splat  301
+
+# ── 8. Old suburb URL pattern safety net ──────────────────────────────────────
+# Catches any inbound links using the retired /dallas-fort-worth-suburbs/[city] path.
+/dallas-fort-worth-suburbs/*  /dallas-fort-worth-suburbs  301
