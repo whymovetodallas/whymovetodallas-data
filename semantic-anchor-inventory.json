@@ -1882,7 +1882,7 @@
       "distHtmlPath": "dist/new-construction-dfw.html",
       "canonicalEntityId": "site:dfw-new-construction",
       "pageFamily": "new-construction",
-      "pageSha256": "da4e2106d168654c3a5192504cc1579a513233a2ae4122b1c83f18fc36ea393e"
+      "pageSha256": "48b2cd464decb58e7a67744d172cbf7579d7e475abd996d066cbde925742c529"
     },
     {
       "distHtmlPath": "dist/north-richland-hills-texas-things-to-do.html",
@@ -61583,7 +61583,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/new-construction-dfw.html",
       "selector": "[data-wmtd-frame=\"compare.table\"]",
-      "pageSha256": "da4e2106d168654c3a5192504cc1579a513233a2ae4122b1c83f18fc36ea393e",
+      "pageSha256": "48b2cd464decb58e7a67744d172cbf7579d7e475abd996d066cbde925742c529",
       "buildId": "sha256:e06999ed5dd59a5dac7e63eda2b8fb73d81787103f6bca687b7e90e2ed7b4161"
     },
     {
@@ -61595,7 +61595,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/new-construction-dfw.html",
       "selector": "[data-wmtd-frame=\"contact.cta\"]",
-      "pageSha256": "da4e2106d168654c3a5192504cc1579a513233a2ae4122b1c83f18fc36ea393e",
+      "pageSha256": "48b2cd464decb58e7a67744d172cbf7579d7e475abd996d066cbde925742c529",
       "buildId": "sha256:e06999ed5dd59a5dac7e63eda2b8fb73d81787103f6bca687b7e90e2ed7b4161"
     },
     {
@@ -61607,7 +61607,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/new-construction-dfw.html",
       "selector": "[data-wmtd-frame=\"faq\"]",
-      "pageSha256": "da4e2106d168654c3a5192504cc1579a513233a2ae4122b1c83f18fc36ea393e",
+      "pageSha256": "48b2cd464decb58e7a67744d172cbf7579d7e475abd996d066cbde925742c529",
       "buildId": "sha256:e06999ed5dd59a5dac7e63eda2b8fb73d81787103f6bca687b7e90e2ed7b4161"
     },
     {
@@ -61619,7 +61619,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/new-construction-dfw.html",
       "selector": "[data-wmtd-frame=\"new-construction.intro\"]",
-      "pageSha256": "da4e2106d168654c3a5192504cc1579a513233a2ae4122b1c83f18fc36ea393e",
+      "pageSha256": "48b2cd464decb58e7a67744d172cbf7579d7e475abd996d066cbde925742c529",
       "buildId": "sha256:e06999ed5dd59a5dac7e63eda2b8fb73d81787103f6bca687b7e90e2ed7b4161"
     },
     {
@@ -61631,7 +61631,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/new-construction-dfw.html",
       "selector": "[data-wmtd-frame=\"new-construction.price-tiers\"]",
-      "pageSha256": "da4e2106d168654c3a5192504cc1579a513233a2ae4122b1c83f18fc36ea393e",
+      "pageSha256": "48b2cd464decb58e7a67744d172cbf7579d7e475abd996d066cbde925742c529",
       "buildId": "sha256:e06999ed5dd59a5dac7e63eda2b8fb73d81787103f6bca687b7e90e2ed7b4161"
     },
     {
@@ -61643,7 +61643,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/new-construction-dfw.html",
       "selector": "[data-wmtd-frame=\"new-construction.process\"]",
-      "pageSha256": "da4e2106d168654c3a5192504cc1579a513233a2ae4122b1c83f18fc36ea393e",
+      "pageSha256": "48b2cd464decb58e7a67744d172cbf7579d7e475abd996d066cbde925742c529",
       "buildId": "sha256:e06999ed5dd59a5dac7e63eda2b8fb73d81787103f6bca687b7e90e2ed7b4161"
     },
     {
@@ -61655,7 +61655,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/new-construction-dfw.html",
       "selector": "[data-wmtd-frame=\"new-construction.schools\"]",
-      "pageSha256": "da4e2106d168654c3a5192504cc1579a513233a2ae4122b1c83f18fc36ea393e",
+      "pageSha256": "48b2cd464decb58e7a67744d172cbf7579d7e475abd996d066cbde925742c529",
       "buildId": "sha256:e06999ed5dd59a5dac7e63eda2b8fb73d81787103f6bca687b7e90e2ed7b4161"
     },
     {
@@ -61667,7 +61667,7 @@
       "contractVersion": "1",
       "distHtmlPath": "dist/new-construction-dfw.html",
       "selector": "[data-wmtd-frame=\"new-construction.suburbs\"]",
-      "pageSha256": "da4e2106d168654c3a5192504cc1579a513233a2ae4122b1c83f18fc36ea393e",
+      "pageSha256": "48b2cd464decb58e7a67744d172cbf7579d7e475abd996d066cbde925742c529",
       "buildId": "sha256:e06999ed5dd59a5dac7e63eda2b8fb73d81787103f6bca687b7e90e2ed7b4161"
     }
   ]
